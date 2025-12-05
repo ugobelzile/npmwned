@@ -34,10 +34,10 @@ package_name,package_versions,sources
 
 ## Usage
 
-Save the python script as `scanner.py` and run it via the command line. You must provide the target directory to scan and the path to the CSV database.
+Save the python script as `scan_malware.py` and run it via the command line. You must provide the target directory to scan and the path to the CSV database.
 
 ```bash
-python scanner.py --dir ./path/to/project --csv ./path/to/malware_db.csv
+python scan_malware.py --dir ./path/to/project --csv ./path/to/malware_db.csv
 ```
 
 ### Arguments
